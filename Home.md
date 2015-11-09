@@ -3,6 +3,6 @@
 ###Main Menu
 
 * [Features](./Features)
-* [How to Use](./HowToUse.md)
-* [Changelog](./Changelog.md)
-* [Application](./Application.md)
+* [How to Use](./HowToUse)
+* [Changelog](./Changelog)
+* [Application](./Application)
