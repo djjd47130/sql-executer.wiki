@@ -31,27 +31,25 @@ Base Component for Executing SQL Scripts
 
 **Methods**
 
-* `constructor Create(AOwner: TComponent)` - 
-* `destructor Destroy` - 
-* `procedure ParseSQL` - 
-* `function Execute: TSQLExecResult` - 
-* `function LineCount: Integer` - 
-* `function BlockCount: Integer` - 
+* `procedure ParseSQL` - Forcefully parse SQL (ignoring cache)
+* `function Execute: TSQLExecResult` - Perform execution of SQL Script
+* `function LineCount: Integer` - Total number of SQL Script lines
+* `function BlockCount: Integer` - Total number of SQL Script blocks
 
 **Properties**
 
-* `property Parsed: Boolean` - 
-* `property Blocks: TSQLExecBlocks` - 
-* `property SQL: TStrings` - 
-* `property Connection: TADOConnection` - 
-* `property Options: TSQLExecOptions` - 
-* `property ExecMode: TSQLExecMode` - 
-* `property SplitWord: String` - 
+* `property Parsed: Boolean` - Whether SQL Script has been parsed or not
+* `property Blocks: TSQLExecBlocks` - Access to list of individual blocks
+* `property SQL: TStrings` - SQL Script text to be executed
+* `property Connection: TADOConnection` - SQL Server connection to execute script on
+* `property Options: TSQLExecOptions` - Specific options to control execution
+* `property ExecMode: TSQLExecMode` - Whether to return record sets or not
+* `property SplitWord: String` - Change keyword "GO" to something else
 
 **Events**
 
-* `property OnBlockStart: TSQLBlockEvent` - 
-* `property OnBlockFinish: TSQLBlockEvent` - 
+* `property OnBlockStart: TSQLBlockEvent` - When a block starts executing
+* `property OnBlockFinish: TSQLBlockEvent` - When a block finishes executing
 
 ###TSQLExecBlock (TObject)
 
@@ -59,17 +57,15 @@ Contains information of a single SQL Script block
 
 **Methods**
 
-* `constructor Create(AOwner: TSQLExecBlocks)` - 
-* `destructor Destroy` - 
-* `function DatasetCount: Integer` - 
+* `function DatasetCount: Integer` - Total number of datasets in block result
 
 **Properties**
 
-* `property Index: Integer` - 
-* `property Status: TSQLExecStatus` - 
-* `property SQL: TStrings` - 
-* `property Line: Integer` - 
-* `property Affected: Integer` - 
-* `property Message: String` - 
-* `property Errors: TStrings` - 
-* `property Datasets[const Index: Integer]: TClientDataSet` - 
+* `property Index: Integer` - Position of block within SQL Script
+* `property Status: TSQLExecStatus` - Current or resulting status of block execution
+* `property SQL: TStrings` - SQL Script specific to block
+* `property Line: Integer` - Starting line number of block within SQL Script
+* `property Affected: Integer` - Total rows affected in execution
+* `property Message: String` - Error message of execution
+* `property Errors: TStrings` - List of output messages (such as "PRINT")
+* `property Datasets[const Index: Integer]: TClientDataSet` - Access to individual dataset in result
