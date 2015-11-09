@@ -12,12 +12,6 @@ SQL Exec is a component (`TSQLExec`) which can be optionally installed into the 
 2. Assign a `TADOConnection` component to the `Connection` property
 3. Assign SQL Text to the `SQL` property
 4. Choose specific options
-  * Options: `soUseTransactions` - Whether or not to use transaction mode
-  * Options: `soAbortOnFail` - Whether or not to abort execution on script error
-  * Options: `soForceParse` - Whether or not to forcefully parse (ignoring cache)
-  * Options: `soPrintOutput` - Whether or not to detect print statements [Deprecated]
-  * `ExecMode` - Whether to execute with or without record sets
-  * `SplitWord` - Change keyword "GO" to something else
 5. Assign event handlers
   * `OnBlockStart` - When a particular block starts execution
   * `OnBlockFinish` - When a particular block finishes execution
@@ -33,10 +27,10 @@ Base Component for Executing SQL Scripts
 
 **Methods**
 
-* `procedure ParseSQL` - Forcefully parse SQL (ignoring cache)
-* `function Execute: TSQLExecResult` - Perform execution of SQL Script
-* `function LineCount: Integer` - Total number of SQL Script lines
-* `function BlockCount: Integer` - Total number of SQL Script blocks
+* `procedure ParseSQL` - Forcefully parse SQL into blocks (ignoring cache)
+* `function Execute: TSQLExecResult` - Perform execution of SQL Script (one block at a time)
+* `function LineCount: Integer` - Total number of SQL Script lines (in SQL property)
+* `function BlockCount: Integer` - Total number of SQL Script blocks (after parsed)
 
 **Properties**
 
@@ -45,7 +39,13 @@ Base Component for Executing SQL Scripts
 * `property SQL: TStrings` - SQL Script text to be executed
 * `property Connection: TADOConnection` - SQL Server connection to execute script on
 * `property Options: TSQLExecOptions` - Specific options to control execution
+  * `soUseTransactions` - Whether or not to use transaction mode
+  * `soAbortOnFail` - Whether or not to abort execution on script error
+  * `soForceParse` - Whether or not to forcefully parse (ignoring cache)
+  * `soPrintOutput` - Whether or not to detect print statements [Deprecated]
 * `property ExecMode: TSQLExecMode` - Whether to return record sets or not
+  * `smExecute` - Execute script without returning data
+  * `smRecordsets` - Execute script and return data
 * `property SplitWord: String` - Change keyword "GO" to something else
 
 **Events**
