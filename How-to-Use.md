@@ -18,6 +18,8 @@ SQL Exec is a component (`TSQLExec`) which can be optionally installed into the 
   * Read function result (`TSQLExecResult`) to determine success or failure
   * `OnBlockFinish` event should be used for reading output messages and datasets
 
+***
+
 ###TSQLExec (TComponent)
 
 Base Component for Executing SQL Scripts
@@ -49,6 +51,8 @@ Base Component for Executing SQL Scripts
 
 * `property OnBlockStart: TSQLBlockEvent` - When a block starts executing
 * `property OnBlockFinish: TSQLBlockEvent` - When a block finishes executing
+
+***
 
 ###TSQLExecBlock (TObject)
 
