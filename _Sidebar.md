@@ -4,8 +4,9 @@
 
 * **[Features](./Features)**
 * **[How to Use](./How To Use)**
-  * **[TSQLExec Component](./TSQLExec Component)**
-  * **[TSQLExecBlock Object](./TSQLExecBlock Object)**
+* **[Documentation](./Documentation)**
+  * **[TSQLExec Component](./TSQLExec)**
+  * **[TSQLExecBlock Object](./TSQLExecBlock)**
 * **[Changelog](./Changelog)**
 * **[Application](./Application)**
 * **[FAQ](./FAQ)**
