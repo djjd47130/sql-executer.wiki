@@ -1,5 +1,7 @@
 #How to Use SQL Exec
 
+_Unit: `SQLExec.pas`_
+
 ###Summary
 
 SQL Exec is a component (`TSQLExec`) which can be optionally installed into the Delphi IDE via any package. You attach it to a connection, assign some script, choose some options, set some optional events, and execute.
