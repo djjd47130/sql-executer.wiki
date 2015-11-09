@@ -1,6 +1,6 @@
 #SQL Script Executer
 
-_Fully featured SQL text editor, allowing you to execute large SQL Script files on multiple databases at once using ADO_
+_Execute large SQL Script files with "GO" statements using ADO_
 
 ##Main Menu
 
