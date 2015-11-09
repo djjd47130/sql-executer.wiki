@@ -17,10 +17,3 @@ SQL Exec is a component (`TSQLExec`) which can be optionally installed into the 
   * Call `TSQLExec.Execute`
   * Read function result (`TSQLExecResult`) to determine success or failure
   * `OnBlockFinish` event should be used for reading output messages and datasets
-
-***
-###Documentation
-
-* [TSQLExec Component](./TSQLExec Component)
-* [TSQLExecBlock Object](./TSQLExecBlock Object)
-
