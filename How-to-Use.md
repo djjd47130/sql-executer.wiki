@@ -13,9 +13,6 @@ SQL Exec is a component (`TSQLExec`) which can be optionally installed into the 
 3. Assign SQL Text to the `SQL` property
 4. Choose specific options
 5. Assign event handlers
-  * `OnBlockStart` - When a particular block starts execution
-  * `OnBlockFinish` - When a particular block finishes execution
-  * `OnPrint` - When a particular block returns "PRINT" message [Deprecated]
 6. Execute script and read result
   * Call `TSQLExec.Execute`
   * Read function result (`TSQLExecResult`) to determine success or failure
