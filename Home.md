@@ -2,7 +2,7 @@
 
 ###Main Menu
 
-* [Features](./Features.md)
+* [Features](./Features)
 * [How to Use](./HowToUse.md)
 * [Changelog](./Changelog.md)
 * [Application](./Application.md)
