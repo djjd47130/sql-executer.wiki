@@ -4,8 +4,8 @@ _Fully featured SQL text editor, allowing you to execute large SQL Script files 
 
 ##Main Menu
 
-* [Features](./Features)
-* [How to Use](./How To Use)
-* [Changelog](./Changelog)
-* [Application](./Application)
-* [FAQ](./FAQ)
+* [Features](./Features) - What does SQL Exec do?
+* [How to Use](./How To Use) - How do I use SQL Exec?
+* [Changelog](./Changelog) - What has changed?
+* [Application](./Application) - Demo Application
+* [FAQ](./FAQ) - Frequently Asked Questions
