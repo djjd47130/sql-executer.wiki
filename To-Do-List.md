@@ -22,3 +22,4 @@
 20. Make Save As save the file extension on new files
 21. Finish implementing total lines affected
 22. Implement monitoring file date/time for changes
+23. Implement option to externally open multiple files in same instance
