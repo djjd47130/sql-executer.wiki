@@ -10,6 +10,8 @@ What SQL Exec does is break down the SQL script file and executes each "Block" o
 
 Each individual block gets executed separately. Along with this, if any block produced any output messages (such as "PRINT" commands), they are available after each Block has finished executing.
 
+[Read More on Output Messages](./How to Use Output Messages)
+
 ##Return Record Sets
 
 Along with the Output Messages, you can also acquire multiple Record Sets after each block has finished executing. One single SQL block may produce multiple record sets, which are in turn transformed into a Client Dataset for convenience.
