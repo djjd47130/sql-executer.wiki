@@ -6,6 +6,8 @@ Using Microsoft SQL Server Management Studio, and otherwise Microsoft SQL Server
 
 What SQL Exec does is break down the SQL script file and executes each "Block" of script at a time, between each "GO" statement. Each block then reports its own exceptions, output messages, and even recordsets.
 
+[Read More on GO Statements](./How to Use GO Statements)
+
 ##Report Output Messages
 
 Each individual block gets executed separately. Along with this, if any block produced any output messages (such as "PRINT" commands), they are available after each Block has finished executing.
