@@ -2,6 +2,10 @@
 
 _Execute large SQL Script files with "GO" statements using ADO_
 
+**NOTE**: This documentation refers to version 2 in the separate branch:
+
+https://github.com/djjd47130/sql-executer/tree/SQL-Exec-V2
+
 ##Main Menu
 
 * [Features](./Features) - What does SQL Exec do?
