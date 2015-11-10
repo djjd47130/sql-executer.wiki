@@ -18,6 +18,8 @@ Along with the Output Messages, you can also acquire multiple Record Sets after 
 
 While running a large SQL script, you can optionally use SQL Server transaction mode. If while using this, a script error occurs anywhere, everything gets rolled back automatically. 
 
+[Read More on Transaction Mode](./How to Use Transaction Mode)
+
 ##Measure Progress
 
 As a plus of using this SQL Executer, since each block is split up in its own execution, you can also measure the progress of running a large script. For example, a script file over 30,000 lines of code, with over 2,000 "GO" statements. Use the events to update a progress bar or status bar.
