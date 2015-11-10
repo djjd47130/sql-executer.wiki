@@ -13,3 +13,5 @@ The whole purpose of this library is to split script up into blocks using these 
 
     CreateStoredProcRequiringTable
     GO
+
+In certain instances, if that stored procedure required that new table, there's a chance that new table won't actually be finished creating by the time the stored procedure is created. Using "GO" between these guarantees that the table has been created before creating the SP which requires it. Without it, it could report an output message warning you of this mishap.
