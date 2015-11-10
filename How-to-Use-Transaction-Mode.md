@@ -1,0 +1,3 @@
+SQL Exec supports transaction mode. When the entire execute process begins, the ADO Connection activates "Begin Tran". If the script succeeds without errors, then "Commit" is called. If the script returned any errors, then it will automatically call "Rollback". So if you have a large SQL Script to execute, and somewhere towards the end you have a script error, the entire script's execution will be rolled back (All blocks executed).
+
+To enable Transaction Mode, enable the option `soUseTransactions` in the `TSQLExec`'s `Options` property. 
