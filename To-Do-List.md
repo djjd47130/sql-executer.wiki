@@ -1,0 +1,24 @@
+#To Do List
+
+1. Finish implementing command line execution
+2. Finish implementing multi-tab documents
+3. Implement Status Bar Text (Both Main and Script Windows)
+4. Implement more events from thread to update progress
+5. Implement better exception handling
+6. Fix issue of datasets with read-only columns
+7. Finish implementing script output window
+8. Finish implementing browsing database objects in tree view
+9. Finish implementing viewing database objects in selected view
+10. Stabilize block events from thread to form
+11. Implement database browsing right-click popup menu
+12. Implement Find/Find All/Replace
+13. Implement Edit menu Cut/Copy/Paste/Delete/GoTo
+14. Implement Drag/Drop to open file
+15. Finish implementing showing datasets
+16. Finish implementing showing output messages
+17. Finish implementing recent documents in file menu
+18. Implement script block view window
+19. Implement Help Menu
+20. Make Save As save the file extension on new files
+21. Finish implementing total lines affected
+22. Implement monitoring file date/time for changes
