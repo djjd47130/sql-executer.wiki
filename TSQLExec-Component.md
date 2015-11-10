@@ -19,7 +19,6 @@ Base Component for Executing SQL Scripts
   * `soUseTransactions` - Whether or not to use transaction mode
   * `soAbortOnFail` - Whether or not to abort execution on script error
   * `soForceParse` - Whether or not to forcefully parse (ignoring cache)
-  * `soPrintOutput` - Whether or not to detect print statements [Deprecated]
 * `property ExecMode: TSQLExecMode` - Whether to return record sets or not
   * `smExecute` - Execute script without returning data
   * `smRecordsets` - Execute script and return data
