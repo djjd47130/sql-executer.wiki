@@ -1,0 +1,1 @@
+A single block of SQL Script can produce any number of record sets. Each one is automatically loaded into the block to be read in the `TSQLExec.OnBlockFinish` event. During this event handler, read `Block.DatasetCount` to see the number of datasets returned, and `Block.Datasets[]` to read a specific dataset.
