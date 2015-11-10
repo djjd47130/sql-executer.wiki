@@ -18,6 +18,8 @@ Each individual block gets executed separately. Along with this, if any block pr
 
 Along with the Output Messages, you can also acquire multiple Record Sets after each block has finished executing. One single SQL block may produce multiple record sets, which are in turn transformed into a Client Dataset for convenience.
 
+[Read More on Record Sets](./How to Use Record Sets)
+
 ##Use Transaction Mode
 
 While running a large SQL script, you can optionally use SQL Server transaction mode. If while using this, a script error occurs anywhere, everything gets rolled back automatically. 
