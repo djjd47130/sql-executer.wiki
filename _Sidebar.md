@@ -1,9 +1,9 @@
-* **[Home](./Home)**
+## **[Home](./Home)**
 
 ***
 
-* **[Features](./Features)**
-* **[How to Use](./How To Use)**
+### **[Features](./Features)**
+### **[How to Use](./How To Use)**
 * **[Documentation](./Documentation)**
   * **[TSQLExec](./TSQLExec Component)**
   * **[TSQLExecBlock](./TSQLExecBlock Object)**
