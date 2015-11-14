@@ -15,3 +15,5 @@
   * Removed tabs from object detail box
   * Implemented busy spinner in Chrome Tabs
 * Worked on thread to be more stable (still needs work)
+* Implemented app close save prompt
+* Worked on handling database drop-down issues (still needs work)
