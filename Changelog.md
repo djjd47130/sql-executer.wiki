@@ -17,3 +17,10 @@
 * Worked on thread to be more stable (still needs work)
 * Implemented app close save prompt
 * Worked on handling database drop-down issues (still needs work)
+
+**JD - 2015-11-14**
+
+* Expanded on command line parameters
+* Started implementing enforcement of single instance
+  * Still needs work - currently always uses 1 instance
+  * Need to finish passing command line parameters
