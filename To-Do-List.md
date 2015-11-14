@@ -23,3 +23,4 @@
 21. Finish implementing total lines affected
 22. Implement monitoring file date/time for changes
 23. Implement option to externally open multiple files in same instance
+24. Change server connection objects to not rely on selected databases
