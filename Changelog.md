@@ -9,3 +9,9 @@
 * Worked on `SQLExecThread.pas` to implement thread to process jobs
   * Partially working, needs more event feedback and error handling
 
+**JD - 2015-11-13**
+
+* Cleaned up UI - more crisp and clean
+  * Removed tabs from object detail box
+  * Implemented busy spinner in Chrome Tabs
+* Worked on thread to be more stable (still needs work)
