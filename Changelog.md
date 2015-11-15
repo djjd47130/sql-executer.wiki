@@ -25,6 +25,7 @@
   * Still needs work - currently always uses 1 instance
   * Need to finish passing command line parameters
 * Moved application files into new "App" directory
+* Moved Chrome Tabs control to top of form
 
 **JD - 2015-11-15**
 
