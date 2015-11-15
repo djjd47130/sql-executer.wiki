@@ -1,5 +1,11 @@
 #To Do List
 
+**NOTE**
+
+Currently in the process of migrating this to the issue list:
+
+https://github.com/djjd47130/sql-executer/issues
+
 1. [DONE] Finish implementing command line execution
 2. [DONE] Finish implementing multi-tab documents
 3. [DONE] Implement Status Bar Text in Script Window
