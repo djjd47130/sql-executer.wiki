@@ -1,8 +1,8 @@
 #To Do List
 
-1. Finish implementing command line execution
-2. Finish implementing multi-tab documents
-3. Implement Status Bar Text (Both Main and Script Windows)
+1. [DONE] Finish implementing command line execution
+2. [DONE] Finish implementing multi-tab documents
+3. [DONE] Implement Status Bar Text in Script Window
 4. Implement more events from thread to update progress
 5. Implement better exception handling
 6. Fix issue of datasets with read-only columns
@@ -14,13 +14,13 @@
 12. Implement Find/Find All/Replace
 13. Implement Edit menu Cut/Copy/Paste/Delete/GoTo
 14. Implement Drag/Drop to open file
-15. Finish implementing showing datasets
-16. Finish implementing showing output messages
+15. [DONE] Finish implementing showing datasets
+16. [DONE] Finish implementing showing output messages
 17. Finish implementing recent documents in file menu
 18. Implement script block view window
-19. Implement Help Menu
+19. [DONE] Implement Help Menu
 20. Make Save As save the file extension on new files
 21. Finish implementing total lines affected
 22. Implement monitoring file date/time for changes
 23. Implement option to externally open multiple files in same instance
-24. Change server connection objects to not rely on selected databases
+24. [DONE] Change server connection objects to not rely on selected databases
