@@ -25,3 +25,8 @@
   * Still needs work - currently always uses 1 instance
   * Need to finish passing command line parameters
 * Moved application files into new "App" directory
+
+**JD - 2015-11-15**
+
+* Fixed issues with current connection / current database refreshing
+* Finished implementing script editing status bar
