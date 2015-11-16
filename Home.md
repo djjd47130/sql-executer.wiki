@@ -13,6 +13,7 @@ https://github.com/djjd47130/sql-executer/tree/SQL-Exec-V2
 * [Documentation](./Documentation)
   * **[TSQLExec](./TSQLExec Component)**
   * **[TSQLExecBlock](./TSQLExecBlock Object)**
+  * **[TSQLExecBlocks](./TSQLExecBlocks Object)**
 * [Changelog](./Changelog) - What has changed?
 * [Application](./Application) - Demo Application
 * [FAQ](./FAQ) - Frequently Asked Questions
