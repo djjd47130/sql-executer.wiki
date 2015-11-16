@@ -4,15 +4,15 @@ Contains information of a single SQL Script block
 
 **Methods**
 
-* `function DatasetCount: Integer` - Total number of datasets in block result
+* _function DatasetCount: Integer_ - Total number of datasets in block result
 
 **Properties**
 
-* `property Index: Integer` - Position of block within SQL Script
-* `property Status: TSQLExecStatus` - Current or resulting status of block execution
-* `property SQL: TStrings` - SQL Script specific to block
-* `property Line: Integer` - Starting line number of block within SQL Script
-* `property Affected: Integer` - Total rows affected in execution
-* `property Message: String` - Error message of execution
-* `property Errors: TStrings` - List of output messages (such as "PRINT")
-* `property Datasets[const Index: Integer]: TClientDataSet` - Access to individual dataset in result
+* _property Index: Integer_ - Position of block within SQL Script
+* _property Status: TSQLExecStatus_ - Current or resulting status of block execution
+* _property SQL: TStrings_ - SQL Script specific to block
+* _property Line: Integer_ - Starting line number of block within SQL Script
+* _property Affected: Integer_ - Total rows affected in execution
+* _property Message: String_ - Error message of execution
+* _property Errors: TStrings_ - List of output messages (such as "PRINT")
+* _property Datasets[const Index: Integer]: TClientDataSet_ - Access to individual dataset in result
