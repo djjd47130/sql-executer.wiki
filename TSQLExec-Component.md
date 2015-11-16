@@ -11,10 +11,9 @@ Base Component for Executing SQL Scripts
 
 **Properties**
 
-* _property Parsed: Boolean_ - Whether SQL Script has been parsed or not
-* _property Blocks: [TSQLExecBlocks](https://github.com/djjd47130/sql-executer/wiki/TSQLExecBlocks-Object)_ - Access to list of individual blocks
-* _property SQL: TStrings_ - SQL Script text to be executed
 * _property Connection: TADOConnection_ - SQL Server connection to execute script on
+* _property SQL: TStrings_ - SQL Script text to be executed
+* _property Parsed: Boolean_ - Whether SQL Script has been parsed or not
 * _property Options: TSQLExecOptions_ - Specific options to control execution
   * _soUseTransactions_ - Whether or not to use transaction mode
   * _soAbortOnFail_ - Whether or not to abort execution on script error
@@ -23,6 +22,7 @@ Base Component for Executing SQL Scripts
   * _smExecute_ - Execute script without returning data
   * _smRecordsets_ - Execute script and return data
 * _property SplitWord: String_ - Change keyword "GO" to something else
+* _property Blocks: [TSQLExecBlocks](https://github.com/djjd47130/sql-executer/wiki/TSQLExecBlocks-Object)_ - Access to list of individual blocks
 
 **Events**
 
