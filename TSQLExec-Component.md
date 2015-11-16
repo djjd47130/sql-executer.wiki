@@ -4,8 +4,8 @@ Base Component for Executing SQL Scripts
 
 **Methods**
 
+* _function Execute: TSQLExecResult_ - Perform execution of SQL Script
 * _procedure ParseSQL_ - Forcefully parse SQL into blocks (ignoring cache)
-* _function Execute: TSQLExecResult_ - Perform execution of SQL Script (one block at a time)
 * _function LineCount: Integer_ - Total number of SQL Script lines (in SQL property)
 * _function BlockCount: Integer_ - Total number of SQL Script blocks (after parsed)
 
