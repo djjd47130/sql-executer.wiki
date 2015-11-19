@@ -22,8 +22,8 @@ https://github.com/djjd47130/sql-executer/issues
 14. [V3] Implement Drag/Drop to open file
 15. [DONE] Finish implementing showing datasets
 16. [DONE] Finish implementing showing output messages
-17. Finish implementing recent documents in file menu
-18. Implement script block view window
+17. [DONE] Finish implementing recent documents in file menu
+18. [V3] Implement script block view window
 19. [DONE] Implement Help Menu
 20. [DONE] Make Save As save the file extension on new files
 21. [V3] Finish implementing total lines affected
