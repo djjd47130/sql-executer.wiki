@@ -31,3 +31,10 @@
 
 * Fixed issues with current connection / current database refreshing
 * Finished implementing script editing status bar
+
+**JD - 2015-11-18**
+
+* Major work on Recents using unit `adpMRU.pas`
+* Cleaned up compiler hints/warnings
+* Added `CmdLine.pas` - `TCmdLine` for parsing command line
+* Created primitive Home tab contents
