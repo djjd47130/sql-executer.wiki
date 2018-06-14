@@ -1,4 +1,4 @@
-#TSQLExec Component
+# TSQLExec Component
 
 Base Component for Executing SQL Scripts
 
